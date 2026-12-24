@@ -1,0 +1,40 @@
+{
+ "id": "Real iPhone",
+ "title": "Real iPhone",
+ "version": "1.0.0",
+ "whole": false,
+ "done": "Done. Start the game to see everything.",
+ "parts": [
+  {
+   "id": "iphone",
+   "name": "iPhone 18 Pro",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-iphone",
+    "mods/stream/real-iphone"
+   ],
+   "files": [],
+   "count": 15,
+   "bytes": 3359824
+  },
+  {
+   "id": "apps",
+   "name": "Official app icons and screens",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-apps"
+   ],
+   "files": [],
+   "count": 105,
+   "bytes": 11575808
+  }
+ ],
+ "roots": [],
+ "old": [],
+ "radio": false
+}

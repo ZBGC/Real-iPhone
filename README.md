@@ -1,0 +1,38 @@
+# Real iPhone
+
+![Real iPhone](docs/banner.jpg)
+
+**The phone in GTA VI (1.0.2.1) becomes an iPhone 18 Pro, with the official apps on it.** One model, 119 pictures, no scripts, no game file changed.
+
+- **iPhone 18 Pro in burgundy:** new 3D model with the camera plateau, three raised lenses, flash, Dynamic Island, Apple logo, all five buttons and a display that reaches the edges. Near and far versions, and the game's own phone cases still fit.
+- **Official icons for all 18 apps:** WhatsApp, ChatGPT, Instagram, Uber, Cash App, Coinbase, Tinder, Zillow, Google Maps, The Weather Channel, Miami Herald, AAA, Camera, Photos, Fitness, Reminders, Phone and Settings.
+- **Inside the apps:** real start screens, the WhatsApp chat background, a green Cash App, the iPhone's call buttons.
+- **Profile pictures** of 18 real brands and departments on Instagram.
+- **iPhone 18 wallpapers** in burgundy, glacier, silver and black. There are eight Miami wallpapers too. Pick them in the phone's settings.
+- **In the shops:** the iPhone 18 box, and the Apple logo on the older phones.
+
+![iPhone 18 Pro](docs/preview.jpg)
+
+## Install
+
+1. Close the game.
+2. Extract the zip into a folder and double-click **`Install.bat`**.
+3. Press **Install** (or **Update** if an older version is there), then start the game.
+
+To remove it, open `Install.bat` again and press **Uninstall**.
+
+Needs VISE 0.9.5 or newer.
+
+## Works together with
+
+- **[Real Apps VI](https://github.com/ZBGC/Real-Apps-VI)** changes the names of the apps (WhatUp becomes WhatsApp, and so on). It has the same icons. Install Real iPhone after it, because the icons here are fitted to the taller display. If you remove one of the two, press Update in the other once.
+- **[Real Florida Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul)** already contains this mod. If you use the Overhaul, you do not need this one.
+
+## Good to know
+
+- The game draws its phone screen for a slightly shorter display, so text looks a little taller than before. The icons are corrected for it.
+- The pictures on this page show the model and icons of the mod, not a screenshot of the game.
+
+## License
+
+MIT License for the model and the setup, see [LICENSE](LICENSE). iPhone, Apple and all app names and logos are trademarks of their owners. This is a free fan mod for offline single player and has no connection to Apple or the other companies.
