@@ -4,11 +4,11 @@
 
 **The phone in GTA VI (1.0.2.1) becomes an iPhone 18 Pro, with the official apps on it.** One model, 119 pictures, no scripts, no game file changed.
 
-- **iPhone 18 Pro in burgundy:** new 3D model with the camera plateau, three raised lenses, flash, Dynamic Island, Apple logo, all five buttons and a display that reaches the edges. Near and far versions, and the game's own phone cases still fit.
+- **iPhone 18 Pro in white:** new 3D model with the camera plateau, three raised lenses, flash, Dynamic Island, Apple logo, all five buttons and a display that reaches the edges. Near and far versions, and the game's own phone cases still fit.
 - **Official icons for all 18 apps:** WhatsApp, ChatGPT, Instagram, Uber, Cash App, Coinbase, Tinder, Zillow, Google Maps, The Weather Channel, Miami Herald, AAA, Camera, Photos, Fitness, Reminders, Phone and Settings.
 - **Inside the apps:** real start screens, the WhatsApp chat background, a green Cash App, the iPhone's call buttons.
 - **Profile pictures** of 18 real brands and departments on Instagram.
-- **iPhone 18 wallpapers** in burgundy, glacier, silver and black. There are eight Miami wallpapers too. Pick them in the phone's settings.
+- **Apple's iPhone 18 wallpapers** in black, silver, glacier and burgundy, with signal, Wi-Fi and battery symbols next to the island. There are eight Miami wallpapers too. Pick them in the phone's settings.
 - **In the shops:** the iPhone 18 box, and the Apple logo on the older phones.
 
 ![iPhone 18 Pro](docs/preview.jpg)
@@ -30,7 +30,8 @@ Needs VISE 0.9.5 or newer.
 
 ## Good to know
 
-- The game draws its phone screen for a slightly shorter display, so text looks a little taller than before. The icons are corrected for it.
+- The game draws its phone screen for a slightly shorter display. The picture is fitted to the whole screen, so text looks a little taller. The icons are corrected for it.
+- Signal, Wi-Fi and battery are part of the wallpaper and do not change. The clock and the weather are live.
 - The pictures on this page show the model and icons of the mod, not a screenshot of the game.
 
 ## License

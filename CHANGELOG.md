@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0] - 2026-12-24
+- **The iPhone 18 Pro is white.** Body, camera plateau, rings and buttons follow Apple's silver model.
+- **The picture fills the screen** instead of leaving a dark strip at the bottom, and the Dynamic Island sits higher.
+- **Apple's own iPhone 18 wallpapers** in black, silver, glacier and burgundy, with signal, Wi-Fi and battery symbols next to the island. The symbols are part of the picture and do not change.
+- **The installer finds Tequila** as well as VODKA, and the folder it is started from.
+- **Not possible yet:** the round frame around the selected app on the phone stays until VISE can replace that part of the menu.
+
 ## [1.0.0] - 2026-12-24
 First release.
 
