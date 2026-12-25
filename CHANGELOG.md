@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.1.1] - 2026-12-25
+- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.
+
 ## [1.1.0] - 2026-12-24
 - **The iPhone 18 Pro is white.** Body, camera plateau, rings and buttons follow Apple's silver model.
 - **The picture fills the screen** instead of leaving a dark strip at the bottom, and the Dynamic Island sits higher.
