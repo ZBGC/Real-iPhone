@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.0] - 2026-12-26
+- **iPhone 18 Pro Full-Glass Screen, Square Ring & Dynamic Island UI Overhaul (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**
+  - Updated `prop_am_smartphone_01a.zft` and added `le_screen_b_smartphone_01a.zdr` for rounded screen corners with zero bezel gap and edge-to-edge display scaling.
+  - Added **46 stock-verified native `.zmt` layouts**: tighter top status bar (`phone_home_main_onf7cxa.zmt`), rounded-square white selection ring (`phone_app_tile_ysmc48r.zmt`) with top-right notification badges, and **44 app screens** with headers shifted neatly below the Dynamic Island.
+  - Updated all **14 wallpapers** to fit the refined top bar, cleaned edges on **36 square app icons**, and added **2 new Cash App bank icons** (`real_apps_vi_cashapp_premium.dgtex` & `_small.dgtex`).
+
 ## [1.2.2] - 2026-12-26
 - **Synced v3.1.0 Release Alignment:** updated `vise.mod.json` and `Install.bat` to `1.2.2`.
 

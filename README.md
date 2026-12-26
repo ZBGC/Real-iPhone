@@ -38,3 +38,7 @@ Built for **VISE v1.0.0+** (required for the native rounded-square home screen U
 ## License
 
 MIT License for the model and the setup, see [LICENSE](LICENSE). iPhone, Apple and all app names and logos are trademarks of their owners. This is a free fan mod for offline single player and has no connection to Apple or the other companies.
+
+## Credits
+
+- **[JustBlan1984](https://github.com/JustBlan1984)** — iPhone 18 Pro rounded full-glass screen (`le_screen_b_smartphone_01a.zdr` + bezel fix), 46 JOAAT-verified native `.zmt` UI layouts (smaller status bar, rounded-square selection ring, and app headers below the Dynamic Island), edge-cleaned square app icons, Cash App bank icon swap, and fitted wallpapers (v1.3.0).
