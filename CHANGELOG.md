@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.1] - 2026-12-26
+- **Edge-to-Edge iPhone 18 Pro Screen Overhaul:** tightened the titanium bezel to 2.0 mm, matched the curved glass corners, and stretched the stored display box full-height behind the Dynamic Island pill (`prop_am_smartphone_01a.zft`).
+- **Clean Startup & Upgraded Installer:** removed non-streaming `0x*.zmt` files from `mods/stream/real-iphone/` to eliminate `vise.log` warnings, and added collapsible **Customize parts** toggles to `Install.bat`.
+
 ## [1.2.0] - 2026-12-26
 - **Native iPhone 18 Pro Home Screen UI Overhaul (VISE v1.0.0):**
   - Added `mods/stream/real-iphone/0xeee9f6b752ffb582.zmt` (`app_tile`): replaces GTA VI's circular app selection ring with a crisp iOS **rounded-square (`UIRectangle`, radius 32)** focus frame, removes the circular drop shadow, and shifts notification badges to the top-right corner of each icon.

@@ -1,7 +1,7 @@
 {
  "id": "Real iPhone",
  "title": "Real iPhone",
- "version": "1.2.0",
+ "version": "1.2.1",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -17,8 +17,8 @@
     "mods/stream/real-iphone"
    ],
    "files": [],
-   "count": 17,
-   "bytes": 3391821
+   "count": 15,
+   "bytes": 3359824
   },
   {
    "id": "apps",
