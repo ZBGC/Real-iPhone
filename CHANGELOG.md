@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.2.2] - 2026-12-26
+- **Synced v3.1.0 Release Alignment:** updated `vise.mod.json` and `Install.bat` to `1.2.2`.
+
 ## [1.2.1] - 2026-12-26
 - **Edge-to-Edge iPhone 18 Pro Screen Overhaul:** tightened the titanium bezel to 2.0 mm, matched the curved glass corners, and stretched the stored display box full-height behind the Dynamic Island pill (`prop_am_smartphone_01a.zft`).
 - **Clean Startup & Upgraded Installer:** removed non-streaming `0x*.zmt` files from `mods/stream/real-iphone/` to eliminate `vise.log` warnings, and added collapsible **Customize parts** toggles to `Install.bat`.
