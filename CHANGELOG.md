@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.0] - 2026-12-26
+- **Native iPhone 18 Pro Home Screen UI Overhaul (VISE v1.0.0):**
+  - Added `mods/stream/real-iphone/0xeee9f6b752ffb582.zmt` (`app_tile`): replaces GTA VI's circular app selection ring with a crisp iOS **rounded-square (`UIRectangle`, radius 32)** focus frame, removes the circular drop shadow, and shifts notification badges to the top-right corner of each icon.
+  - Added `mods/stream/real-iphone/0xf1a2138fa194fa06.zmt` (`homescreen_main`): tucks the status bar beside the Dynamic Island and tightens the app grid margins and vertical spacing to match an authentic iPhone screen layout.
+- **One-folder VISE Manager support:** added schema-valid `vise.mod.json` (`vise.mod.v1`) for VISE v1.0.0 alongside `Install.bat`.
+
 ## [1.1.2] - 2026-12-25
 - **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.7.
 

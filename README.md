@@ -4,6 +4,7 @@
 
 **The phone in GTA VI (1.0.2.1) becomes an iPhone 18 Pro, with the official apps on it.** One model, 119 pictures, no scripts, no game file changed.
 
+- **Native iOS home screen UI (VISE v1.0.0):** rounded-square app selection focus frame (replacing GTA VI's circular ring), top-right notification badges, status bar tucked beside the Dynamic Island, and tighter iOS icon spacing.
 - **iPhone 18 Pro in white:** new 3D model with the camera plateau, three raised lenses, flash, Dynamic Island, Apple logo, all five buttons and a display that reaches the edges. Near and far versions, and the game's own phone cases still fit.
 - **Official icons for all 18 apps:** WhatsApp, ChatGPT, Instagram, Uber, Cash App, Coinbase, Tinder, Zillow, Google Maps, The Weather Channel, Miami Herald, AAA, Camera, Photos, Fitness, Reminders, Phone and Settings.
 - **Inside the apps:** real start screens, the WhatsApp chat background, a green Cash App, the iPhone's call buttons.
@@ -21,7 +22,7 @@
 
 To remove it, open `Install.bat` again and press **Uninstall**.
 
-Needs VISE 0.9.5 or newer.
+Built for **VISE v1.0.0+** (required for the native rounded-square home screen UI and one-folder `vise.mod.json` package support; model & icons also work on VISE 0.9.5+).
 
 ## Works together with
 
