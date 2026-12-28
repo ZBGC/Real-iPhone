@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.2] - 2026-12-28
+- **Phones in missions and during calls:** the screen could turn white. All phones in the game share one screen, and it is the game's own again. The Dynamic Island now sits above the picture and no longer covers text. The picture has a slim black border, as before version 1.3.0. If you prefer the picture from edge to edge, copy it from `optional/edge-to-edge-phone` in the zip; phones in missions can then turn white again.
+- **App icons, start screens and the frame around the selected app** are square again on that screen.
+- **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
+
 ## [1.3.1] - 2026-12-27
 - **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
 
