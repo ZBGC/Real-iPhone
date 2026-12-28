@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.3.1] - 2026-12-27
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
 ## [1.3.0] - 2026-12-26
 - **iPhone 18 Pro Full-Glass Screen, Square Ring & Dynamic Island UI Overhaul (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**
   - Updated `prop_am_smartphone_01a.zft` and added `le_screen_b_smartphone_01a.zdr` for rounded screen corners with zero bezel gap and edge-to-edge display scaling.
