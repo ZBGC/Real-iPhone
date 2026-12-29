@@ -22,7 +22,7 @@
 
 To remove it, open `Install.bat` again and press **Uninstall**.
 
-Built for **VISE v1.0.0+** (required for the native rounded-square home screen UI and one-folder `vise.mod.json` package support; model & icons also work on VISE 0.9.5+).
+Built for **VISE v1.2.0+** (version 1.1.0 turns the phone layout files down; required for the native rounded-square home screen UI and one-folder `vise.mod.json` package support; model & icons also work on VISE 0.9.5+).
 
 ## Optional: the picture from edge to edge
 
