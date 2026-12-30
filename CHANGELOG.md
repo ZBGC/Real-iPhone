@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.3.4] - 2026-12-30
+- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you!
+
 ## [1.3.3] - 2026-12-29
 - **The installer** tells you when your VISE is older than 1.2.1. Version 1.1.0 turned the phone layout files down, 1.2.0 and newer accept them.
 
