@@ -24,6 +24,10 @@ To remove it, open `Install.bat` again and press **Uninstall**.
 
 Built for **VISE v1.2.0+** (version 1.1.0 turns the phone layout files down; required for the native rounded-square home screen UI and one-folder `vise.mod.json` package support; model & icons also work on VISE 0.9.5+).
 
+## Only the phone, with the game's own icons
+
+Open `Install.bat`, click **Customize parts**, untick **Official app icons and screens** and press **Install** (or **Update**). You get the iPhone and keep the apps the way the game has them. The choice is remembered for the next update. Without the installer, leave out the folder `mods/textures/real-apps`.
+
 ## Optional: the picture from edge to edge
 
 The folder `optional/edge-to-edge-phone` in the zip makes the picture reach the edges of the glass. All phones in the game share that screen, so the phones of other characters, and your own phone during a call, can turn white with it. Copy its `mods` folder into the folder of your launcher to use it, and press Update in `Install.bat` to go back.
